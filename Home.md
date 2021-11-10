@@ -8,4 +8,4 @@ characters:
  - spiderman: web shooter: does 40 - 50 damage but can only be used 4 times. face punch: does 30 - 45 damage. flying kick: 75% chance to do 35 - 60 and 25% chance to do 20 - 25. think: increases energy by .2 but if energy is greater than 2 you can't use it.
  - shobe: requested. i try not to change these much. cheese toss - does 30 damage and heals 15 health cheese wall - gains 7 defense and 10 health cheesy onslaught - does 69 damage (why 69? idk)
  - wyvern: requested. starts wit 110 health and 10 defense. fire breath: does 20 - 30 damage and removes .05 energy from your opponent. claw swipe: does 30 - 50 damage.
- - thanos: smash: does 25 - 45 damage. 
+ - thanos: smash: does 25 - 45 damage. thanos snap: has a 50% chance of doing 50 - 70 damage or does 50 damage to you.
