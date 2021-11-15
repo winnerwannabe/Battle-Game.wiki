@@ -18,4 +18,4 @@ characters:
  - Blue_Fire64: /kill: ??? burn: does 35 damage, removes .075 energy and does damage for 4 more rounds. stab: bow shot(winnerwannabe) but 20 - 80 instead of 20 - 70 bone shield: does 10 damage to enemy and you gain 5 - 15 defense. god apple: explained in winnerwannabe. armor break: does 10 damage and removes 50 defense from enemy. shield: explained in winnerwannabe. enchant armor: explained in winnerwannabe. accelerate regeneration: makes healing and gaining energy faster.
  - coral guardian: requested. ocean's light: adds .05 energy and 5 - 20 defense. protector of the tomb: does 25 - 45 damage.
  - covid vaccine: requested. antibodies: does 20 - 50 damage. purify: increases energy and health. immune system: adds 10 defense.
- - 
+ - voldemort: original. crucio: attack renamed. killing curse: 50% chance of doing 50 damage to you and 50% chance of doing 50 damage to the enemy. regeneration: heals you for 6 rounds. create horcrux: heals 50 or if your health is under 50, brings you back to one hundred health but can only be used 7 times.
