@@ -3,7 +3,7 @@ Welcome to the Battle-Game wiki!
 stats: (please note that there are no limits to how far these stats can go. this is a choice not something i'm working on.)
  - health: pretty self explanatory. if it drops below 0 you die.
  - energy: almost everything you do is multiplied by energy.
- - damage: all damage is subtracted from damage(e.g. damage(10) - defense(5) = total(5)).
+ - defense: all damage is subtracted from damage(e.g. damage(10) - defense(5) = total(5)).
 
 characters:
  - spiderman: one of the original characters(marked original. i don't change these much). web shooter: does 40 - 50 damage but can only be used 4 times. face punch: does 30 - 45 damage. flying kick: 75% chance to do 35 - 60 and 25% chance to do 20 - 25. think: increases energy by .2 but if energy is greater than 2 you can't use it.
@@ -13,4 +13,5 @@ characters:
  - pikachu: original. thunder shock: does 40 - 50 damage but has a 25% chance to do 10 damage to you. tail slap: does 35 damage. pika block: does 5-10 damage and makes you immortal for one round. evolve: turns you into raichu and resets your health.
  - raichu: original. can only be accessed by using pikachu. thunder punch: does 45 - 55 damage. wild charge: does 50 - 60 but has a 50% chance of doing 10 - 25 damage to you. raichu block: same as pika block but does 10 - 15 damage. unevolve: resets your health to 100 and turns you into pikachu.
  - Hercules: original. arrow shots: has a 75% chance of doing 50 - 65 damage and a 25% chance of missing. club strike: does 35 damage. equalize heaths: if your health is lower than the enemy, your health becomes equal to your enemy.
- - jedi: lightsaber slash: renamed attack. force whirlwind: does 60 damage but can only be used twice. battlemind: increases your energy by .4 but if your energy is over 2, you can't use it.
+ - jedi: original. lightsaber slash: renamed attack. force whirlwind: does 60 damage but can only be used twice. battlemind: increases your energy by .4 but if your energy is over 2, you can't use it.
+ - winnerwannabe: bow shot: 75% chance to do 20 - 70 damage, 25% chance to do 0 - 40 damage. axe hit: 50% chance of doing 50 damage and decreasing your enemy's defense by 5 50% chance of doing 25 damage. god apple: heals 15 health, 3 defense, and .01 energy. also gains energy and health for 4 rounds. enchant armor: gains 10 - 20 defense (half as much if defense over one hundred), and one level in one of 4 types of thorns (twice as much if defense is over 100). /kill: ??? potion of weakness: enemy looses .2 energy and defense equal to your energy, looses energy for 4 rounds and defense for 2 rounds. shield: makes you immortal for one round. energy drain: does 10 - 30 damage and heals half as much. also drains .5% from enemy in energy and gains .25% in energy. sacrifice: sacrifice health and gain energy or vice versa multiplier from health to energy is .005 (energy to health is times 200). does 5 damage for 4 - 6 rounds and adds 5 damage to all poison damage in the future. corode: enemy looses 5 defense for 2 rounds and adds 5 to all poison defense lost.
