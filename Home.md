@@ -22,3 +22,5 @@ characters:
  - mewtwo: original. doom desire: does 25 - 35 and has a 50% chance of doing 5 - 15 more damage. spacial rend: does 50 - 70 damage psycho boost: does 20 - 80 damage.
  - medusa: original. starts with a bit into every type of thorns. claw slice: does 35 damage. stone gaze: 50% chance to do 50 damage. snake bite: does 40 - 45 damage and does damage for the next 6 rounds or does 15 - 25 damage.
  - teacher: ruler smack: does 30 - 45 damage. apple: has a 75% chance of healing 25 - 50 and a 25% chance of having a 75% chance of healing 0 - 30 and a 25% chance of doing 0 - 30 damage. pencil stab: does 35 damage.
+ - dummy: can't use most player moves. attack self: does 10 damage to yourself. gain energy: gain .1 energy. lose energy: lose .1 energy
+ - spinal millipede: requested. starts with 20 defense. steel skin: gain 5 - 30 defense. needle barrage: does 25 - 45 damage.
