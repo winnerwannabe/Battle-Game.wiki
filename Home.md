@@ -20,3 +20,4 @@ characters:
  - covid vaccine: requested. antibodies: does 20 - 50 damage. purify: increases energy and health. immune system: adds 10 defense.
  - voldemort: original. crucio: attack renamed. killing curse: 50% chance of doing 50 damage to you and 50% chance of doing 50 damage to the enemy. regeneration: heals you for 6 rounds. create horcrux: heals 50 or if your health is under 50, brings you back to one hundred health but can only be used 7 times.
  - mewtwo: original. doom desire: does 25 - 35 and has a 50% chance of doing 5 - 15 more damage. spacial rend: does 50 - 70 damage psycho boost: does 20 - 80 damage.
+ - medusa: original. starts with a bit into every type of thorns. claw slice: does 35 damage. stone gaze: 50% chance to do 50 damage. snake bite: does 40 - 45 damage and does damage for the next 6 rounds or does 15 - 25 damage.
