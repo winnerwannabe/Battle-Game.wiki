@@ -26,3 +26,4 @@ characters:
  - spinal millipede: requested. starts with 20 defense. steel skin: gain 5 - 30 defense. needle barrage: does 25 - 45 damage.
  - covid-19: requested. infect: enemy takes damage for 4 rounds and loses .05 energy. poison: takes damage for 4 rounds and more damage than before when poisoned. virus: do 50 damage.
  - firebeast: requested. fire beam: does 20 - 40 damage and enemy loses .05 energy. beast slash: does 40 - 50 damage. spiritual flame: gain .025 energy and 10 defense, does 10 damage. wings of flame: gain 10 - 20 defense and health.
+ - crawler: requested. blazeing rage: energy goes up by .075 bloody onslaught: does 50 damage.
