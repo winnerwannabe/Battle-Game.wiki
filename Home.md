@@ -19,3 +19,4 @@ characters:
  - coral guardian: requested. ocean's light: adds .05 energy and 5 - 20 defense. protector of the tomb: does 25 - 45 damage.
  - covid vaccine: requested. antibodies: does 20 - 50 damage. purify: increases energy and health. immune system: adds 10 defense.
  - voldemort: original. crucio: attack renamed. killing curse: 50% chance of doing 50 damage to you and 50% chance of doing 50 damage to the enemy. regeneration: heals you for 6 rounds. create horcrux: heals 50 or if your health is under 50, brings you back to one hundred health but can only be used 7 times.
+ - mewtwo: original. doom desire: does 25 - 35 and has a 50% chance of doing 5 - 15 more damage. spacial rend: does 50 - 70 damage psycho boost: does 20 - 80 damage.
