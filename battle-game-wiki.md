@@ -27,3 +27,4 @@ characters:
  - covid-19: requested. infect: enemy takes damage for 4 rounds and loses .05 energy. poison: takes damage for 4 rounds and more damage than before when poisoned. virus: do 50 damage.
  - firebeast: requested. fire beam: does 20 - 40 damage and enemy loses .05 energy. beast slash: does 40 - 50 damage. spiritual flame: gain .025 energy and 10 defense, does 10 damage. wings of flame: gain 10 - 20 defense and health.
  - crawler: requested. blazeing rage: energy goes up by .075 bloody onslaught: does 50 damage.
+ - withered stone: requested. pound: does 20 damage. absorb: enemy takes 10 damage and loses .2 energy, gain 10 health and .2 energy.
